@@ -1,0 +1,173 @@
+
+
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+
+* { 
+    box-sizing: border-box; 
+
+  }
+
+}
+#hello {
+    background-image: url('../pictures/hello.jpg');
+    height: 500px;
+    background-size: cover;
+
+}
+   
+
+#hello form {
+    text-align: center;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+
+#brands {
+    background: #eff7fc;
+    background-size: cover;
+    padding: 30px;
+    text-align: center;
+}
+
+
+#logo-footer {
+    height: 50px;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 30px;
+    margin: 15px;
+    text-align: center;
+}
+
+#results {
+    background: #f7f4f4;
+    background-size: cover;
+    padding: 30px;
+    text-align: center;
+    border: 1px solid #f7f4f4;
+    border-radius: 10px;
+    color : white;
+    display : inline-block;
+    margin: 10px;
+}
+
+
+
+header {
+    padding: 30px;
+    height: 50px;
+}
+
+ .container {
+    padding: 1100px;
+    margin: 0px;
+ }
+
+ .picture {
+    height: 35px;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 30px;
+    margin: 15px;
+ }
+
+
+ .center {
+    display: flex;
+    text-align : center;
+    justify-content: center;
+}
+
+
+h1
+    {
+        text-align: center;
+        margin-top: 50px;
+        color: #f7f4f4;
+        text-transform: uppercase;
+        font-weight: 400px;
+        font-size: 2.9em;
+        margin-bottom: 10px;
+
+    }
+
+
+h2 {
+    text-align: center;
+    color: #f7f4f4;
+    font-weight: 500px;
+   
+
+}
+
+input[typ= url] /* [type="text"] input[type="email"], input[type="password"] */  {
+    padding: 17px 30px;
+    margin: 10px;
+    width: 50%;
+    border: none;
+    border-radius: 3px;
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.4);
+    font-size: 1.3em;
+}
+
+
+input[type="submit"] {
+    padding: 17px 30px;
+    margin: 10px;
+    width: 50%;
+    border: none;
+    border-radius: 3px;
+    background-color: #f08205;
+    color: white;
+    font-size: 1.3em;
+    cursor: pointer;
+    text-transform: uppercase;
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.4);
+}
+
+
+ 
+h3 {
+    text-align: center;
+    color: #ee6123;
+    padding-bottom: 30px;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+
+
+footer {
+    background-color: white;
+    color: #333;
+    text-align: center;
+    padding: 30px;
+    margin-top: 30px;
+    text-transform: uppercase;
+    font-size: 0.9em;
+}
+
+footer #logo {
+    height: 35px;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 30px;
+    margin: 10px;
+    text-align: center;
+}
+
+
+a {
+    color: #f08205;
+    text-decoration: none;
+    font-weight: bold;
+}
