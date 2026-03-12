@@ -8,11 +8,11 @@ class Personnage {
     private $couleurCasquette = "Rouge";
     private $_vie = 100;
     private $_nom ="Unknown";
-     }
+     
 
 
     //Méthodes
-    public function getForce() {
+    public function getForce($force) {
         return $this->_force;
     }
 
@@ -52,27 +52,17 @@ class Personnage {
         } else if($force >= $this->_vie) {
             $this->_vie = 0;
             return;
-           
-    
+         }
             }
-        }
-        $this->_vie -= $force; // Réduit la vie de 10 points
-        echo "Le personnage a reçu $force points de dégâts. Vie restante: " . $this->_vie . "\n";
+   
+    
 
-
+        public function __construct($nom, $force, $couleur) {
+        $this->_nom = $nom;
+        $this->setForce($force);
+        $this->setCouleurCasquette($couleur);
     }
-
-
-
-
-
-
-
-
-
-
-
-
+}
 
 
     $mario = new Personnage("Mario", 70, "Rouge");
@@ -87,13 +77,11 @@ class Personnage {
     $mario->frapper($luigi);
 
     // Constructeur et méthodes supplémentaires
+           
 
-    public function __construct($nom, $force, $couleur) {
-        $this->_nom = $nom;
-        $this->setForce($force);
-        $this->setCouleurCasquette($couleur);
-    }
-
+      $this->_vie -= $force; // Réduit la vie de 10 points
+        echo "Le personnage a reçu $force points de dégâts. Vie restante: " . $this->_vie . "\n";
+ 
  ?>
 
 
@@ -128,7 +116,7 @@ class Personnage {
 
 
 
-?>
+
 
 
 
